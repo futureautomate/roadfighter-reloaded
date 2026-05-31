@@ -2,9 +2,21 @@
 
 ## Prerequisites
 
-- **Node.js ≥ 18** (developed on 22.12 — older 18 LTS works too).
-- **npm ≥ 9** (ships with Node).
-- A modern browser. WebGL is preferred; the game falls back to Canvas automatically.
+The game is pure JavaScript (Phaser 3 + Vite). **No Python, Ruby, C/C++ compilers, or
+native dependencies are required.** Just Node and Git.
+
+| Tool | Required version | Verify with |
+|---|---|---|
+| **Node.js** | ≥ 18 *(developed on 22.12)* | `node --version` |
+| **npm** | ≥ 9 *(ships with Node)* | `npm --version` |
+| **Git** | any recent version | `git --version` |
+| **Browser** | Chrome / Edge / Firefox / Safari (last ~3 years) | — |
+
+Get Node from https://nodejs.org/ (LTS installer), Git from https://git-scm.com/. Both
+work identically on Windows, macOS, and Linux.
+
+**WebGL** is preferred for rendering; the game falls back to 2D Canvas automatically if
+the browser/GPU doesn't support it.
 
 ## First-time install
 

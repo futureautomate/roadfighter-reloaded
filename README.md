@@ -11,35 +11,50 @@
 
 ## ▶️ Play it
 
+### Prerequisites
+
+Just **Node.js** and **Git** — that's it. **No Python, no Ruby, no compilers, no native
+dependencies.** Phaser + Vite is pure JavaScript and runs anywhere Node does.
+
+| Tool | Required version | Where to get it | Verify with |
+|---|---|---|---|
+| **Node.js** | ≥ 18 *(tested on 22.12)* | https://nodejs.org/ — grab the **LTS** installer | `node --version` |
+| **npm** | ≥ 9 *(ships with Node)* | — | `npm --version` |
+| **Git** | any recent version | https://git-scm.com/ | `git --version` |
+| **Browser** | Chrome / Edge / Firefox / Safari (last 3 years) | — | — |
+
+**OS support**: Windows 10/11, macOS, Linux — all work identically. Tested primarily on
+Windows 11 + Chrome.
+
+> **🛜 First install needs internet** — `npm install` downloads ~13 packages (~50 MB of
+> `node_modules`). After that the game runs fully offline in your browser.
+
+### Install + run
+
 ```bash
 git clone git@github-work:futureautomate/roadfighter-reloaded.git
 cd roadfighter-reloaded
-npm install
-npm run dev
+npm install          # one-time, ~30 sec on decent internet
+npm run dev          # starts dev server with hot-reload
 ```
 
-Opens at **http://localhost:5173/**.
+Opens at **http://localhost:5173/** automatically.
 
 > **Heads up — Windows TLS workaround**: if `npm install` fails with
-> `UNABLE_TO_VERIFY_LEAF_SIGNATURE`, your AV / firewall is intercepting HTTPS and Node
-> doesn't trust the substituted root. The fix is to point Node at the Windows trusted-cert
-> store. See [docs/SETUP.md](docs/SETUP.md#tls-cert-workaround) for the one-time setup.
-
-### Requirements
-
-- **Node.js** ≥ 18 (tested on 22.12)
-- **npm** ≥ 9
-- A modern browser (Chrome / Edge / Firefox / Safari — anything from the last 3 years)
+> `UNABLE_TO_VERIFY_LEAF_SIGNATURE`, your antivirus / firewall is intercepting HTTPS and
+> Node doesn't trust the substituted root certificate. **One-time fix** in
+> [docs/SETUP.md](docs/SETUP.md#tls-cert-workaround).
 
 ### Build for production
 
 ```bash
-npm run build        # outputs to dist/
+npm run build        # outputs to dist/  (static files, ~10 MB)
 npm run preview      # serve dist/ locally to test the production build
 ```
 
-The contents of `dist/` are a static site — drop it anywhere that serves static files
-(GitHub Pages, Cloudflare Pages, Netlify, your own VPS behind nginx / Caddy).
+The contents of `dist/` are a **static site** — drop it anywhere that serves static files
+(GitHub Pages, Cloudflare Pages, Netlify, Vercel, S3, your own VPS behind nginx / Caddy).
+**No server runtime required** — pure HTML/JS/assets.
 
 ---
 
