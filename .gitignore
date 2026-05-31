@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local CA bundle (machine-specific; generated to work around TLS interception)
+win-ca-bundle.pem
+
+# Downloaded source asset packs (zips + extracted originals — re-downloadable
+# from the URLs in docs/ASSETS.md; bulky and unnecessary for the build).
+assets/audio/music/_source/
+assets/audio/sfx/_source/
+assets/sprites/cars/_source/
+
+# Local editor / agent state
+.claude/
+.idea/
+.vscode/
+
+# Logs & misc
+*.log
+npm-debug.log*
+.DS_Store
+.vite/
